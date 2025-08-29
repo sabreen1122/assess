@@ -1,0 +1,20 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+header ul li {
+    @apply px-2
+}
+
+.bg-primary {
+    background:rgb(120, 113, 113)
+}
+.bg-secondary {
+    background:rgb(255, 255, 255)
+}
+.mobiule-nav {
+    @apply fixed top-0 bg-gray-600 w-full h-full;
+}
+.mobile-nav ul li{
+    @apply w-full h-full text-center border-b-2 ;
+}
